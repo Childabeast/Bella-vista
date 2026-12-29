@@ -1,7 +1,7 @@
-@font-face {font-family: Fraunces; src: url(fonts/fraunces.ttf); font-weight: 100 900; font-display: swap}
-@font-face {font-family: Caprasimo; src: url(fonts/caprasimo.ttf); font-display: swap}
-@font-face {font-family: Oswald; src: url(fonts/oswald.ttf); font-weight: 500; font-display: swap}
-@font-face {font-family: Source; src: url(fonts/sourceserif4.ttf); font-display: swap}
+@font-face {font-family: Fraunces; src: url(fraunces.ttf); font-weight: 100 900; font-display: swap}
+@font-face {font-family: Caprasimo; src: url(caprasimo.ttf); font-display: swap}
+@font-face {font-family: Oswald; src: url(oswald.ttf); font-weight: 500; font-display: swap}
+@font-face {font-family: Source; src: url(sourceserif4.ttf); font-display: swap}
 :root {
   --cream: #fff6e3;
   --red: #ac271e;
@@ -23,7 +23,7 @@ body {
 }
 body::after {
   content: "";
-  background: url(images/grain.svg);
+  background: url(grain.svg);
   position: absolute;
   inset: 0;
   opacity: .19;
